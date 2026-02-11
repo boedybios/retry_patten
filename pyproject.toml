@@ -1,0 +1,11 @@
+[project]
+name = "retry"
+version = "0.1.0"
+description = "Introduction to the Retry Pattern in Python using Tenacity."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "httpx>=0.28.1",
+    "loguru>=0.7.0",
+    "tenacity>=9.1.4",
+]
